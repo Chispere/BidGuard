@@ -1,0 +1,167 @@
+/* ===========================
+   GLOBAL THEME
+   =========================== */
+   :root {
+    --primary: #4a6cf7;
+    --primary-dark: #2f4dd4;
+    --bg-light: #f5f7fb;
+    --text-dark: #1a1a1a;
+    --text-muted: #6c757d;
+    --card-radius: 14px;
+    --transition: 0.25s ease;
+    --shadow-soft: 0 3px 10px rgba(0,0,0,0.08);
+    --shadow-hover: 0 6px 20px rgba(0,0,0,0.12);
+  }
+  
+  /* Smooth animations */
+  * {
+    transition: background-color var(--transition),
+                color var(--transition),
+                box-shadow var(--transition),
+                transform var(--transition);
+  }
+  
+  /* Page background */
+  body.custom-theme {
+    background: var(--bg-light);
+    font-family: "Inter", "Poppins", "Segoe UI", sans-serif;
+    color: var(--text-dark);
+  }
+  
+  /* ===========================
+     NAVBAR
+     =========================== */
+  .custom-navbar {
+    background: #ffffff;
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .custom-navbar .nav-link {
+    color: var(--text-dark) !important;
+    font-weight: 500;
+  }
+  
+  .custom-navbar .nav-link:hover {
+    color: var(--primary) !important;
+  }
+  
+  /* ===========================
+     GLOBAL CARDS
+     =========================== */
+  .custom-card {
+    background: #ffffff;
+    border-radius: var(--card-radius);
+    border: none;
+    padding: 20px;
+    box-shadow: var(--shadow-soft);
+  }
+  
+  .custom-card:hover {
+    transform: translateY(-3px);
+    box-shadow: var(--shadow-hover);
+  }
+  
+  /* ===========================
+     BUTTONS
+     =========================== */
+  .btn-custom {
+    background: var(--primary);
+    color: #fff;
+    border-radius: 30px;
+    padding: 9px 22px;
+    border: none;
+    font-weight: 500;
+  }
+  
+  .btn-custom:hover {
+    background: var(--primary-dark);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+  
+  /* Warning badge (e.g., "Awaiting Response") */
+  .custom-badge-warning {
+    background: #ffe7a3;
+    color: #8a6e00;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 500;
+  }
+  
+  /* ===========================
+     TABLE STYLE (Non-conflicting)
+     =========================== */
+  .custom-table thead {
+    background: var(--primary);
+    color: #fff;
+  }
+  
+  .custom-table tr {
+    background: #fff;
+  }
+  
+  .custom-table tbody tr:hover {
+    background: #f2f5ff;
+  }
+  
+  .custom-table td, 
+  .custom-table th {
+    vertical-align: middle;
+  }
+  
+  /* ===========================
+     FORMS
+     =========================== */
+  .custom-input {
+    border-radius: 10px;
+    border: 1px solid #dce1ef;
+    padding: 10px 14px;
+  }
+  #logo{
+    color: #4a6cf7;
+  }
+  
+  .custom-input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(74,108,247,0.25);
+  }
+  
+  /* ===========================
+     VENDOR DASHBOARD – Bid Button
+     =========================== */
+  .bid-now-button {
+    border-radius: 20px !important;
+    padding: 6px 14px !important;
+    font-weight: 500;
+  }
+  
+  .bid-now-button:hover {
+    transform: translateY(-3px);
+  }
+  
+  /* ===========================
+     FOOTER
+     =========================== */
+  .custom-footer {
+    padding: 20px;
+    background: #ffffff;
+    text-align: center;
+    box-shadow: var(--shadow-soft);
+    margin-top: 30px;
+    border-radius: var(--card-radius);
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+  
+  /* ===========================
+     ANIMATIONS
+     =========================== */
+  .fade-in {
+    animation: fadeIn 0.45s ease forwards;
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+  

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard - BidGuard</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+          <a class="navbar-brand" href="index.html">Bid<span id="logo">Guard</span></a> <!-- Brand / logo link -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav"> <!-- Collapsible nav on small screens -->
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="nav">
+            <ul class="navbar-nav ms-auto"> <!-- Right aligned nav links -->
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="admin-dashboard.html">Dashboard</a></li>
+              <li class="nav-item"><a class="nav-link" href="admin-login.html">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+  <div class="container py-4">
+    <h2>Admin Dashboard</h2>
+
+    <!-- Upload Project -->
+    <div class="mb-4 card p-3">
+      <h4>Upload New Project</h4>
+      <input id="projectDesc" class="form-control mb-2" placeholder="Project description">
+      <input id="projectDeadline" type="date" class="form-control mb-2">
+      <button id="uploadProjectBtn" class="btn btn-primary">Upload Project</button>
+      <p id="projectMsg" class="mt-2"></p>
+    </div>
+    
+    <!-- Submitted Bids -->
+    <div class="mb-4 card p-3">
+      <h4>Submitted Bids</h4>
+      <table class="table" id="bidsTable">
+        <thead>
+          <tr><th>Vendor</th><th>Project</th><th>Amount</th><th>AI Score</th></tr>
+        </thead>
+        <tbody>
+          <!-- script.js populates this -->
+        </tbody>
+      </table>
+      <button class="btn btn-success" onclick="runAI()">Run AI Verifier</button>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script src="firebase.js"></script>
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
